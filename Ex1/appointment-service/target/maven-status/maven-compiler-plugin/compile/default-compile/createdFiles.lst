@@ -1,0 +1,8 @@
+com\medical\appointmentservice\entity\Appointment.class
+com\medical\appointmentservice\config\ResilienceConfig.class
+com\medical\appointmentservice\repository\AppointmentRepository.class
+com\medical\appointmentservice\service\DoctorClientService.class
+com\medical\appointmentservice\service\AppointmentService.class
+com\medical\appointmentservice\AppointmentServiceApplication.class
+com\medical\appointmentservice\controller\AppointmentController.class
+com\medical\appointmentservice\exception\GlobalExceptionHandler.class
